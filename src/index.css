@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import '@xyflow/react/dist/style.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d14;
+  --surface: #13131e;
+  --surface2: #1a1a28;
+  --border: rgba(255,255,255,0.08);
+  --border-2: rgba(255,255,255,0.12);
+  --text: #f0f0f8;
+  --text2: #c8c8d8;
+  --muted: #7a7a9a;
+  --muted2: #5a5a7a;
+  --accent: #7c6af5;
+  --accent-light: rgba(124,106,245,0.15);
+  --accent-border: rgba(124,106,245,0.3);
+  --green: #10b981;
+  --green-bg: rgba(16,185,129,0.12);
+  --green-border: rgba(16,185,129,0.3);
+  --amber: #f59e0b;
+  --amber-bg: rgba(245,158,11,0.12);
+  --red: #ef4444;
+  --red-bg: rgba(239,68,68,0.12);
+  --wa: #25d366;
+  --wa-bg: rgba(37,211,102,0.12);
+  --shadow: 0 4px 24px rgba(0,0,0,0.4);
+  --r: 10px; --r-sm: 6px; --r-lg: 14px;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100vh;
+}
+#root { height: 100vh; display: flex; flex-direction: column; }
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
+
+/* React Flow overrides */
+.react-flow__background { background: var(--bg); }
+.react-flow__edge-path { stroke: rgba(124,106,245,0.5); stroke-width: 2; }
+.react-flow__arrowhead { fill: rgba(124,106,245,0.5); }
+.react-flow__controls { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); }
+.react-flow__controls-button { background: var(--surface); border: none; color: var(--muted); fill: var(--muted); }
+.react-flow__controls-button:hover { background: var(--surface2); fill: var(--text); }
+.react-flow__minimap { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); }
+
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes typing { 0%,100% { opacity:0.3; } 50% { opacity:1; } }
